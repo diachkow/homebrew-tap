@@ -20,8 +20,11 @@ cask "pomodoro-blood" do
   ]
 
   caveats <<~EOS
-    pomodoro.blood isn't registered with Apple, so macOS refuses to open it the first time.
+    macOS blocks pomodoro.blood the first time, because it isn't registered with Apple.
     Open it, click Done, and allow it in
     System Settings > Privacy & Security > Open Anyway.
+
+    There is a smoother way without Homebrew, where nothing gets blocked:
+      https://diachkow.github.io/pomodoro.blood/#install
   EOS
 end
