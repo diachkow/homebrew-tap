@@ -1,6 +1,6 @@
 cask "pomodoro-blood" do
-  version "0.2.0"
-  sha256 "d6b23b997913dc6251d484230070abf745fd9319294a0fd72c3877e731a3b665"
+  version "0.3.0"
+  sha256 "03cbfafb6b0fd9fdf7db610289aea30a525550bca1a5454ca46d66a154a8dc67"
 
   url "https://github.com/diachkow/pomodoro.blood/releases/download/v#{version}/pomodoro-blood.zip"
   name "pomodoro.blood"
